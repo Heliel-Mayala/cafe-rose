@@ -1,0 +1,106 @@
+/*=======Image principale====*/
+.hero img{
+    width: 100%;/*l'image prend toute la langueur de la page*/
+    height: auto;/* ajuste automatiquement la hauteur*/
+    display: block;
+}
+/*===== Section avec formulaire et vidéo====*/
+/*Contenneur principal regroupant le formulaire et la vidéo*/
+
+.content-section{
+    display: flex;/*utilisation de fex pour alligner les elements sur une seule ligne*/
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;/*reduit la largeur à 90% pour ne pas toucher les bordures*/
+    max-width: 1200px;
+    margin: 50px auto;/*l'espace en haut et en bas de 50px est centrée horizontalement */
+}
+/*======== FORMULAIRE D'INSCRIPTION =========*/
+/* contenneur du formulaire*/
+.form-section{
+    width: 45%; /* le formulaire prend 45% de la largeur qui est la moitié de 90%*/
+    background-color: black;
+    opacity: 0.8;
+    color: white;
+    padding: 20px;
+}
+
+/*Style du types du formulaire*/
+.form-section h2{
+    text-align: center;
+margin-bottom: 10px;
+}
+
+/*Style des labels*/
+form label{
+    margin-top: 20px;
+    display: block;
+}
+/* Style des champs de saisie ou des inputs*/
+form input{
+    width: 100%; /*champs qui prennent la largeur disponible */
+    padding: 4px; /* Ajouter l'espace interieur */
+    margin-top: 5px; /* Espace externe du haut de chaque champs*/
+    border-radius: 5px; /*permet d'arrondir les coins*/
+    border: none; /* la valeur none permet d'enlèver les bordure par défaut */
+}
+/*Style du bouton */
+button{
+    width: 100%; /*Le buton prend toute la largeur */
+    padding: 6px; /*Ajouter l'espace à l'interieur*/
+    margin-top: 15 px; /* espacement au dessus du bouton*/
+    border: none; /* enlever les bordure du bouton*/
+    background-color: pink;
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/*======= Vidéo ========*/
+/* Contenneur de la vidéo*/
+.video-section{
+    width: 45%; /* prend la moitié de la vidéo*/
+}
+/*Style de la video*/
+.video-section video{
+    width: 100%; /* Ici la vidéo prends toute la largeur de div*/
+    border-radius: 8px; /* arrondir légerment les coins de la vidéo*/
+}
+/*====== Pied de page ======*/
+
+footer{
+    background-color: black;
+    opacity: 0.8;
+    color: white;
+    padding: 15px; /*Ajouter un espace interieur*/
+    text-align: center;
+    margin-top: 50px;
+}
+/*=====RESPONSIVITE=====*/
+/*Regles css appliquées aux ecrans de taille inferieur à 768px*/
+/* ajustement du header : alignement en colonne*/
+.nav container{
+    flex-direction: column; /* placer les éléments du div de header les uns en dessus des autres*/
+    text-align: center;
+}
+/* Menu : afficher les éléments du menu en colonnr*/
+.nav links{
+    flex-direction: column;/*placer les éléments du menu en colonne*/
+    margin-top: 10px;/* ajouter un petit espace au dessus*/
+
+}
+.nav links li{
+    margin-top: 5px 0;
+}
+/* section 2: formulaire et video en colonne*/
+.content-section{
+    flex-direction: column;/* formulaire au dessus de la video*/
+    align-items: center;/* centrer les éléments*/
+
+}
+
+/* style du formulaire et de la video*/
+.form-section, .section-video{
+    width: 100%;
+    margin-bottom: 20px;
+}

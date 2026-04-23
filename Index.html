@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Rose</title>
+    <link rel="stylesheet" href="Style.CSS">
+</head>
+<body>
+    <!--Entete avec le logo à gauche et le le menu à droite-->
+
+    <header>
+        <!--Le conteneur pour englober le logo et le menu--> 
+        <div class="nav conteneur">
+            <!--Le logo est le nom du site-->
+            <h1 class="logo">CAFE ROSE</h1>
+            <!--Le menu de notre site à droite-->
+            <nav>
+                <!--Le menu de notre site-->
+                <ul class="nav-links">
+                    <li><a href="#">Acceuil</a></li>
+                    <li><a href="#">Notre histoire</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Commander</a></li>
+                    <li><a href="#">Contact</a></li>
+
+                </ul>
+            </nav>
+
+
+        </div>
+    </header>
+    <!--Première section: image principale-->
+    <Section class="hero">
+        <img src="a10.jpg" alt="image de présentation du café">
+
+    </Section>
+    <!--Deuxième section: contenant le formulaire à gauche et la vidéo à droite-->
+    <section class="content-section">
+        <!--Contenneur pour englober le formulaire et la vidéo-->
+        
+        <!--Formulaire-->
+        <div class="form-section">
+            <h2>Formulaire d'inscription</h2>
+            <form action=""method="post">
+                <label for="nom">nom:</label>
+                <input type="text" id="nom"name="nom" required>
+                
+                <label for="prénom">prénom:</label>
+                <input type="text" id="prénom"prénom="required">
+
+                <label for="Adresse">Adresse:</label>
+                <input type="text" id="Adresse" Adresse="required">
+
+                <label for="Téléphone">Téléphone:</label>
+                <input type="text" id="Téléphone" Téléphone="required">
+
+                <label for="Email">Email:</label>
+                <input type="text" id="Email" Email="required">
+                
+                <label for="password">mot de passe:</label>
+                <input type="text" id="password" name="password" required>
+
+                <label for="password">confirmer le mot de passe:</label>
+                <input type="text"  id="password" name="cpassword" required>
+
+                <button type="submit">S'inscrire</button>
+        
+             </form>
+
+        </div>
+        <!--Vidéo-->
+        <div class="video-section">
+            <video controls autoplay muted>
+                <source src="formation.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la vidéo
+
+            </video>
+
+
+        </div>
+
+    </section>
+    
+    <!-- Pied de page -->
+     <footer>ss</footer>
+
+</body>
+</html>
